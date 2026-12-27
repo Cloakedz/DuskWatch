@@ -1,4 +1,6 @@
-# DuskWatch
+<p align="center"><img src="docs/duskwatch.png" width="186" height="186" alt="Purple hood with glowing eyes"></p>
+
+<h1 align="center">DuskWatch</h1>
 
 A tower defense game for Windows by [Cloakz](https://cloakz.dev/). Hold the road through Moonfall, upgrade your mages, and stop the ghosts before they reach the gate.
 

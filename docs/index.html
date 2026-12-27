@@ -8,7 +8,8 @@
 <meta name="description" content="Download the latest DuskWatch tower defense playtest for Windows. Defend Moonfall against the spirits of the night.">
 <meta property="og:title" content="DuskWatch · Windows playtest">
 <meta property="og:image" content="https://cloakedz.github.io/DuskWatch/duskwatch.png">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="duskwatch.png" type="image/png">
+<link rel="apple-touch-icon" href="duskwatch.png">
 <link rel="preload" href="duskwatch.png" as="image">
 <style>
 *{box-sizing:border-box}html{color-scheme:dark;background:#080714;color:#fff7e7;font:16px/1.5 'Segoe UI',Arial,sans-serif}
@@ -38,14 +39,23 @@ h1{margin:12px 0 25px;font:500 clamp(28px,4.4vh,42px)/1.14 Georgia,serif;letter-
 footer{justify-content:center;gap:24px;padding:15px 0 30px;font-size:14px;color:#cbbfdc}footer span{color:#967fa0}
 @media(max-width:1030px){nav{position:relative;padding:11px 6vw;background:#0a0718}main{width:min(100%,815px)}.cover{mask-image:linear-gradient(transparent,#000 4%,#000 75%,transparent)}}
 @media(max-width:680px){.brand{font-size:18px}.brand img{height:28px;width:28px}nav{font-size:13px}main:before{padding-top:44%}.kicker{font-size:10px;gap:7px;letter-spacing:.14em}.kicker span{font-size:16px}h1{font-size:clamp(21px,5.5vw,30px);margin:8px auto 0;max-width:58%}.cta{margin-top:11vw;height:56px;min-width:min(78%,300px);font-size:18px;padding:0 20px}.meta{margin-bottom:24px}.how{font-size:15px;max-width:340px}.rule{margin-bottom:18px}main:after{min-height:35px}footer{gap:17px}}
+body{display:flex;flex-direction:column;align-items:stretch;background:radial-gradient(ellipse at 50% 28%,#301653 0,#190e32 37%,#0b0718 77%);min-height:100svh}
+body::before{position:absolute;inset:0;content:"";z-index:-1;pointer-events:none;opacity:.6;background-image:radial-gradient(1px 1px at 7% 7%,#e8e6fe 75%,transparent),radial-gradient(1.4px 1.4px at 66% 20%,#ca9eff 60%,transparent),radial-gradient(1px 1px at 23% 67%,#fff 75%,transparent),radial-gradient(1px 1px at 68% 88%,#b49dff 60%,transparent);background-size:231px 270px,311px 282px,137px 235px,370px 308px;mask-image:linear-gradient(to bottom,#000,transparent 93%)}
+nav{position:relative;background:none;padding:15px 4vw}
+main{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;padding:0 16px 14px}
+main::before,main::after{display:none}
+.cover{position:static;width:clamp(148px,29svh,300px);height:auto;mask-image:none;filter:drop-shadow(0 0 48px #9c39eb4a);margin-bottom:16px;image-rendering:pixelated}
+h1{font-weight:700;line-height:1;font-size:clamp(44px,7.3svh,75px);max-width:100%;margin:10px 0 29px;letter-spacing:-.04em;color:#fff2df}
+.cta{margin-top:0}.meta{margin:16px 0 10px}.rule{margin-bottom:9px}.how{max-width:408px}.brand{font-size:18px;font-weight:500}
+@media(max-width:540px){nav{padding:12px 18px}.cover{width:clamp(152px,24svh,210px)}.how{font-size:14px;max-width:320px}footer{font-size:13px;padding:20px 0}.kicker{font-size:11px}}
 </style>
 </head>
 <body>
-<nav aria-label="Site"><a class="brand" href="https://cloakz.dev"><img alt="" width="32" height="32" src="icon.svg">Cloakz</a><a href="https://github.com/Cloakedz/DuskWatch/releases/latest">Release notes <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="Site"><a class="brand" href="https://cloakz.dev">Cloakz</a><a href="https://github.com/Cloakedz/DuskWatch/releases/latest">Release notes <span aria-hidden="true">↗</span></a></nav>
 <main>
-<img class="cover" fetchpriority="high" alt="DuskWatch" width="1254" height="1254" src="duskwatch.png">
+<img class="cover" fetchpriority="high" alt="Purple hood with glowing eyes" width="1254" height="1254" src="duskwatch.png">
 <p class="kicker"><span aria-hidden="true">✦</span> Windows playtest <span aria-hidden="true">✦</span></p>
-<h1>Defend Moonfall.</h1>
+<h1>DuskWatch</h1>
 <a class="cta" aria-label="Download the latest DuskWatch ZIP for Windows" href="https://github.com/Cloakedz/DuskWatch/releases/latest/download/DuskWatch-Windows.zip"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>Download for Windows</a>
 <p class="meta">Windows x64 &nbsp;·&nbsp; ZIP &nbsp;·&nbsp; Latest build</p>
 <div class="rule" aria-hidden="true">✦</div>
