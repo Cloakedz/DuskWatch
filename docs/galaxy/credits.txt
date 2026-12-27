@@ -1,0 +1,11 @@
+Space from Parallax Background 1.1
+
+Artwork by Raphael Hatencia (@RaphaelHatencia), RagnaPixel Studio.
+https://ragnapixel.itch.io/
+
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+The DuskWatch playtest page displays the four original images at pixel
+scale, adjusts the sky's hue and brightness, and moves each layer at a
+different speed. The source PNGs are unchanged.

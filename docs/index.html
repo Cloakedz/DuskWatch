@@ -12,11 +12,19 @@
 <link rel="apple-touch-icon" href="duskwatch.png">
 <link rel="preload" href="duskwatch.png" as="image">
 <link rel="stylesheet" href="playtest.css">
+<script src="galaxy/parallax.js" defer></script>
 <style>
 *{box-sizing:border-box}
 html{color-scheme:dark;background:#080714;color:#fff;font:16px/1.5 'Segoe UI',Arial,sans-serif}
-body{margin:0;min-height:100svh;display:flex;flex-direction:column;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 28%,#301653 0,#190e32 37%,#0b0718 77%)}
-body::before{position:absolute;inset:0;content:"";z-index:-1;pointer-events:none;opacity:.6;background-image:radial-gradient(1px 1px at 7% 7%,#e8e6fe 75%,transparent),radial-gradient(1.4px 1.4px at 66% 20%,#ca9eff 60%,transparent),radial-gradient(1px 1px at 23% 67%,#fff 75%,transparent),radial-gradient(1px 1px at 68% 88%,#b49dff 60%,transparent);background-size:231px 270px,311px 282px,137px 235px,370px 308px;mask-image:linear-gradient(to bottom,#000,transparent 93%)}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;position:relative;isolation:isolate}
+.galaxy{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#160c2a}
+/* 6% overdraw on every side leaves room for the foreground stars to move. */
+.galaxy img{position:absolute;left:-6%;top:-6%;width:112%;height:112%;object-fit:cover;image-rendering:pixelated}
+.galaxy .sky{filter:hue-rotate(43deg) saturate(1.12) brightness(1.24)}
+.galaxy .far{opacity:.75}
+.galaxy .mid{opacity:.64}
+.galaxy .near{opacity:.95}
+.galaxy::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse max(270px,33vw) 74% at 50% 61%,#0e0421df 0%,#10062199 55%,transparent 100%),linear-gradient(#0b0417b3,transparent 17%,transparent 67%,#090513c4)}
 a{color:inherit;text-underline-offset:5px}
 a:focus-visible{outline:3px solid #ffe697;outline-offset:5px}
 nav,footer{display:flex;align-items:center;justify-content:space-between;font-size:14px}
@@ -35,7 +43,7 @@ h1{width:min(100%,clamp(330px,54svh,510px));margin:6px auto 0}
 .rule:before,.rule:after{content:"";height:1px;width:117px;background:linear-gradient(90deg,transparent,#997551)}
 .rule:after{transform:scaleX(-1)}
 footer{justify-content:center;gap:24px;padding:15px 0 30px}
-footer span{color:#c29c71}
+footer .credits{color:#c29c71}
 @media(max-width:540px){
  nav{padding:12px 18px;font-size:13px}
  .how{font-size:14px;max-width:320px}
@@ -46,6 +54,12 @@ footer span{color:#c29c71}
 </style>
 </head>
 <body>
+<div class="galaxy" aria-hidden="true">
+  <img class="sky" src="galaxy/4Sky.png" alt="" data-depth=".25">
+  <img class="far" src="galaxy/3Back.png" alt="" data-depth=".42">
+  <img class="mid" src="galaxy/2Mid.png" alt="" data-depth=".67">
+  <img class="near" src="galaxy/1Front.png" alt="" data-depth="1">
+</div>
 <nav aria-label="Site"><a class="brand" href="https://cloakz.dev">Cloakz</a><a href="https://github.com/Cloakedz/DuskWatch/releases/latest">Release notes <span aria-hidden="true">↗</span></a></nav>
 <main>
 <span class="dw-hood"><img fetchpriority="high" alt="Purple hood with glowing eyes" width="1254" height="1254" src="duskwatch.png"><span class="dw-glint" aria-hidden="true"></span></span>
@@ -56,6 +70,6 @@ footer span{color:#c29c71}
 <div class="rule" aria-hidden="true">✦</div>
 <p class="how">Extract the whole ZIP and open <strong>Duskwatch.exe</strong>.<br>Keep that folder. The game checks for updates when you open it. You choose when to install them.</p>
 </main>
-<footer><a href="https://github.com/Cloakedz/DuskWatch/issues/new">Report a bug</a><span aria-hidden="true">✦</span><a href="https://github.com/Cloakedz/DuskWatch">View on GitHub</a></footer>
+<footer><a href="https://github.com/Cloakedz/DuskWatch/issues/new">Report a bug</a><a class="credits" href="galaxy/credits.txt" aria-label="Background art credits" title="Space by Raphael Hatencia · CC BY 4.0">✦</a><a href="https://github.com/Cloakedz/DuskWatch">View on GitHub</a></footer>
 </body>
 </html>
